@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T03:01:50.340Z",
-  "total_items": 462,
+  "updated_at": "2026-12-08T03:23:27.843Z",
+  "total_items": 483,
   "channels": [
     "120363402868866359@newsletter",
     "120363408089676699@newsletter",
@@ -465,7 +465,28 @@
     "https://chat.whatsapp.com/FfygEfHPK5HEYIhOsvib8n",
     "https://chat.whatsapp.com/Eeza7GYGCu52jsHZrjVJXM",
     "https://chat.whatsapp.com/CoGg6GdjVmtE4GDGew7X6e",
-    "https://chat.whatsapp.com/I4rrUxlxhc6KllTFTYI71Q"
+    "https://chat.whatsapp.com/I4rrUxlxhc6KllTFTYI71Q",
+    "https://chat.whatsapp.com/DGwNRmaPOuuFIOxO7VwBt6",
+    "https://chat.whatsapp.com/KsghMFv8rTF92Gb5Oz7dsr",
+    "https://chat.whatsapp.com/FPljOcL4o9A59SB91xQjkC",
+    "https://chat.whatsapp.com/HB87jFBmVZ5FLrhAroCZbX",
+    "https://chat.whatsapp.com/IqVxeF5BOdVHdXMOCuujt9",
+    "https://chat.whatsapp.com/Dft6pRPAzk8IgPjDzVbg5e",
+    "https://chat.whatsapp.com/GOJNmD5YeTN5Fbcskk2GxW",
+    "https://chat.whatsapp.com/Fc6UDzmwFjq8iBoJ7LBnmK",
+    "https://chat.whatsapp.com/D3M2vmqVDkkAQOjXZaPfWe",
+    "https://chat.whatsapp.com/L9YgAkAM78EDXJDGePXqQs",
+    "https://chat.whatsapp.com/FRTdhiG6r359mcK4NqeGOL",
+    "https://chat.whatsapp.com/KunmaTahjlR9iEJeLO4D6M",
+    "https://chat.whatsapp.com/Dbmmve5SE2I9HiyfM0UF3P",
+    "https://chat.whatsapp.com/L2eHTGB4JONITEZuY5e9Dy",
+    "https://chat.whatsapp.com/Br2UnTkhjXXLjTxh8i150y",
+    "https://chat.whatsapp.com/JbNVJTNGgeZF2ZfjW2F2Nw",
+    "https://chat.whatsapp.com/GUD4G382tnPHPeV9StAsur",
+    "https://chat.whatsapp.com/EKFzgfcbwPc0wITfEEFZU0",
+    "https://chat.whatsapp.com/GONxVKqWZqn0YJtmRsjo4M",
+    "https://chat.whatsapp.com/K1gsEyvELlj6kKc7HOiyiy",
+    "https://chat.whatsapp.com/Bmi0zdiWg875hz8qMksWYg"
   ],
   "notifications": [
     {
@@ -4174,6 +4195,174 @@
       "type": "group",
       "target": "https://chat.whatsapp.com/I4rrUxlxhc6KllTFTYI71Q",
       "added_at": "2026-12-08T03:01:50.340Z"
+    },
+    {
+      "entry_id": "item_1796700207840",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/DGwNRmaPOuuFIOxO7VwBt6",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207841",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/KsghMFv8rTF92Gb5Oz7dsr",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207842",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/FPljOcL4o9A59SB91xQjkC",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207843",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/HB87jFBmVZ5FLrhAroCZbX",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207844",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/IqVxeF5BOdVHdXMOCuujt9",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207845",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/Dft6pRPAzk8IgPjDzVbg5e",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207846",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/GOJNmD5YeTN5Fbcskk2GxW",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207847",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/Fc6UDzmwFjq8iBoJ7LBnmK",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207848",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/D3M2vmqVDkkAQOjXZaPfWe",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207849",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/L9YgAkAM78EDXJDGePXqQs",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207850",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/FRTdhiG6r359mcK4NqeGOL",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207851",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/KunmaTahjlR9iEJeLO4D6M",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207852",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/Dbmmve5SE2I9HiyfM0UF3P",
+      "added_at": "2026-12-08T03:23:27.840Z"
+    },
+    {
+      "entry_id": "item_1796700207853",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/L2eHTGB4JONITEZuY5e9Dy",
+      "added_at": "2026-12-08T03:23:27.841Z"
+    },
+    {
+      "entry_id": "item_1796700207855",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/Br2UnTkhjXXLjTxh8i150y",
+      "added_at": "2026-12-08T03:23:27.841Z"
+    },
+    {
+      "entry_id": "item_1796700207856",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/JbNVJTNGgeZF2ZfjW2F2Nw",
+      "added_at": "2026-12-08T03:23:27.841Z"
+    },
+    {
+      "entry_id": "item_1796700207857",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/GUD4G382tnPHPeV9StAsur",
+      "added_at": "2026-12-08T03:23:27.841Z"
+    },
+    {
+      "entry_id": "item_1796700207858",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/EKFzgfcbwPc0wITfEEFZU0",
+      "added_at": "2026-12-08T03:23:27.841Z"
+    },
+    {
+      "entry_id": "item_1796700207859",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/GONxVKqWZqn0YJtmRsjo4M",
+      "added_at": "2026-12-08T03:23:27.841Z"
+    },
+    {
+      "entry_id": "item_1796700207860",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/K1gsEyvELlj6kKc7HOiyiy",
+      "added_at": "2026-12-08T03:23:27.841Z"
+    },
+    {
+      "entry_id": "item_1796700207861",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/Bmi0zdiWg875hz8qMksWYg",
+      "added_at": "2026-12-08T03:23:27.841Z"
     }
   ]
 }
