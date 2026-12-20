@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T01:52:38.473Z",
-  "total_items": 549,
+  "updated_at": "2026-12-20T03:11:36.999Z",
+  "total_items": 579,
   "channels": [
     "120363402868866359@newsletter",
     "120363408089676699@newsletter",
@@ -311,7 +311,37 @@
     "120363437077370673@newsletter",
     "120363432737220028@newsletter",
     "120363414612739426@newsletter",
-    "120363432898882713@newsletter"
+    "120363432898882713@newsletter",
+    "120363433048948656@newsletter",
+    "120363434263076799@newsletter",
+    "120363434346502441@newsletter",
+    "120363430823850756@newsletter",
+    "120363431999191385@newsletter",
+    "120363432286439312@newsletter",
+    "120363431286840199@newsletter",
+    "120363414782841377@newsletter",
+    "120363415486212516@newsletter",
+    "120363416364637512@newsletter",
+    "120363413960565841@newsletter",
+    "120363433662744192@newsletter",
+    "120363432663803897@newsletter",
+    "120363431492292417@newsletter",
+    "120363433399267555@newsletter",
+    "120363415749169393@newsletter",
+    "120363414344352877@newsletter",
+    "120363431416667609@newsletter",
+    "120363431552738377@newsletter",
+    "120363415343080089@newsletter",
+    "120363432900109698@newsletter",
+    "120363414819288987@newsletter",
+    "120363434056592309@newsletter",
+    "120363414933623042@newsletter",
+    "120363432579980384@newsletter",
+    "120363432857173273@newsletter",
+    "120363432715526157@newsletter",
+    "120363413121110486@newsletter",
+    "120363434402409962@newsletter",
+    "120363415000402684@newsletter"
   ],
   "groups": [
     "https://chat.whatsapp.com/EkllK41mDm8FjTGCVEBvtd",
@@ -4957,6 +4987,246 @@
       "type": "channel",
       "target": "120363432898882713@newsletter",
       "added_at": "2026-12-20T01:52:38.473Z"
+    },
+    {
+      "entry_id": "item_1797736296999",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363433048948656@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297000",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363434263076799@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297001",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363434346502441@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297002",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363430823850756@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297003",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363431999191385@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297004",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363432286439312@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297005",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363431286840199@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297006",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363414782841377@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297007",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363415486212516@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297008",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363416364637512@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297009",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363413960565841@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297010",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363433662744192@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297011",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363432663803897@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297012",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363431492292417@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297013",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363433399267555@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297014",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363415749169393@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297015",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363414344352877@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297016",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363431416667609@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297017",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363431552738377@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297018",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363415343080089@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297019",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363432900109698@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297020",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363414819288987@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297021",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363434056592309@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297022",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363414933623042@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297023",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363432579980384@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297024",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363432857173273@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297025",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363432715526157@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297026",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363413121110486@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297027",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363434402409962@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
+    },
+    {
+      "entry_id": "item_1797736297028",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "channel",
+      "target": "120363415000402684@newsletter",
+      "added_at": "2026-12-20T03:11:36.999Z"
     }
   ]
 }
