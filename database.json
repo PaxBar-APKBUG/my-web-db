@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T04:25:46.656Z",
-  "total_items": 614,
+  "updated_at": "2026-12-21T05:13:24.814Z",
+  "total_items": 580,
   "channels": [
     "120363402868866359@newsletter",
     "120363408089676699@newsletter",
@@ -161,31 +161,6 @@
     "120363432701530285@newsletter",
     "120363429511281710@newsletter",
     "120363409782361079@newsletter",
-    "120363412622818481@newsletter",
-    "120363408896784304@newsletter",
-    "120363408138853894@newsletter",
-    "120363427195742278@newsletter",
-    "120363430155696714@newsletter",
-    "120363430162624582@newsletter",
-    "120363431089626907@newsletter",
-    "120363431229173556@newsletter",
-    "120363431697168674@newsletter",
-    "120363432214611213@newsletter",
-    "120363430481609450@newsletter",
-    "120363412619997370@newsletter",
-    "120363412595647526@newsletter",
-    "120363413694691041@newsletter",
-    "120363430669646700@newsletter",
-    "120363432035782974@newsletter",
-    "120363429737336632@newsletter",
-    "120363413333208583@newsletter",
-    "120363427235262341@newsletter",
-    "120363430354183399@newsletter",
-    "120363413090536080@newsletter",
-    "120363413695505986@newsletter",
-    "120363430336453731@newsletter",
-    "120363429875803170@newsletter",
-    "120363413211025808@newsletter",
     "120363433433074794@newsletter",
     "120363307077684911@newsletter",
     "120363370522421644@newsletter",
@@ -197,14 +172,6 @@
     "120363411240800225@newsletter",
     "120363430046790456@newsletter",
     "120363411961808246@newsletter",
-    "120363414269959043@newsletter",
-    "120363432578760790@newsletter",
-    "120363413535905740@newsletter",
-    "120363433078072515@newsletter",
-    "120363412772173961@newsletter",
-    "120363412265633972@newsletter",
-    "120363430893651312@newsletter",
-    "120363414165430562@newsletter",
     "120363431736092026@newsletter",
     "120363413814657174@newsletter",
     "120363428526845437@newsletter",
@@ -295,7 +262,6 @@
     "120363414075076621@newsletter",
     "120363429684162583@newsletter",
     "120363415188430329@newsletter",
-    "120363409282014452@newsletter",
     "120363414807441147@newsletter",
     "120363344219696461@newsletter",
     "120363282651655914@newsletter",
@@ -2176,206 +2142,6 @@
       "added_at": "2026-11-25T15:05:06.323Z"
     },
     {
-      "entry_id": "item_1795640028467",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363412622818481@newsletter",
-      "added_at": "2026-11-25T20:53:48.467Z"
-    },
-    {
-      "entry_id": "item_1795640163946",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363408896784304@newsletter",
-      "added_at": "2026-11-25T20:56:03.946Z"
-    },
-    {
-      "entry_id": "item_1795640191556",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363408138853894@newsletter",
-      "added_at": "2026-11-25T20:56:31.556Z"
-    },
-    {
-      "entry_id": "item_1795640273623",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363427195742278@newsletter",
-      "added_at": "2026-11-25T20:57:53.623Z"
-    },
-    {
-      "entry_id": "item_1795640300163",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363430155696714@newsletter",
-      "added_at": "2026-11-25T20:58:20.163Z"
-    },
-    {
-      "entry_id": "item_1795640324624",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363430162624582@newsletter",
-      "added_at": "2026-11-25T20:58:44.624Z"
-    },
-    {
-      "entry_id": "item_1795640348711",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363431089626907@newsletter",
-      "added_at": "2026-11-25T20:59:08.711Z"
-    },
-    {
-      "entry_id": "item_1795640379287",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363431229173556@newsletter",
-      "added_at": "2026-11-25T20:59:39.287Z"
-    },
-    {
-      "entry_id": "item_1795640416789",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363431697168674@newsletter",
-      "added_at": "2026-11-25T21:00:16.789Z"
-    },
-    {
-      "entry_id": "item_1795640441601",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363432214611213@newsletter",
-      "added_at": "2026-11-25T21:00:41.601Z"
-    },
-    {
-      "entry_id": "item_1795640471334",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363430481609450@newsletter",
-      "added_at": "2026-11-25T21:01:11.334Z"
-    },
-    {
-      "entry_id": "item_1795640502836",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363412619997370@newsletter",
-      "added_at": "2026-11-25T21:01:42.836Z"
-    },
-    {
-      "entry_id": "item_1795640547400",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363412595647526@newsletter",
-      "added_at": "2026-11-25T21:02:27.400Z"
-    },
-    {
-      "entry_id": "item_1795640575697",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363413694691041@newsletter",
-      "added_at": "2026-11-25T21:02:55.697Z"
-    },
-    {
-      "entry_id": "item_1795640607238",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363430669646700@newsletter",
-      "added_at": "2026-11-25T21:03:27.238Z"
-    },
-    {
-      "entry_id": "item_1795640632692",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363432035782974@newsletter",
-      "added_at": "2026-11-25T21:03:52.692Z"
-    },
-    {
-      "entry_id": "item_1795640656704",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363429737336632@newsletter",
-      "added_at": "2026-11-25T21:04:16.704Z"
-    },
-    {
-      "entry_id": "item_1795640682853",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363413333208583@newsletter",
-      "added_at": "2026-11-25T21:04:42.853Z"
-    },
-    {
-      "entry_id": "item_1795640706659",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363427235262341@newsletter",
-      "added_at": "2026-11-25T21:05:06.659Z"
-    },
-    {
-      "entry_id": "item_1795640731283",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363430354183399@newsletter",
-      "added_at": "2026-11-25T21:05:31.283Z"
-    },
-    {
-      "entry_id": "item_1795640754781",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363413090536080@newsletter",
-      "added_at": "2026-11-25T21:05:54.781Z"
-    },
-    {
-      "entry_id": "item_1795640778458",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363413695505986@newsletter",
-      "added_at": "2026-11-25T21:06:18.458Z"
-    },
-    {
-      "entry_id": "item_1795640803921",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363430336453731@newsletter",
-      "added_at": "2026-11-25T21:06:43.921Z"
-    },
-    {
-      "entry_id": "item_1795640827368",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363429875803170@newsletter",
-      "added_at": "2026-11-25T21:07:07.368Z"
-    },
-    {
-      "entry_id": "item_1795640854472",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363413211025808@newsletter",
-      "added_at": "2026-11-25T21:07:34.472Z"
-    },
-    {
       "entry_id": "item_1795654228265",
       "username": "yuki",
       "role": "user",
@@ -2462,70 +2228,6 @@
       "type": "channel",
       "target": "120363411961808246@newsletter",
       "added_at": "2026-11-26T01:59:38.925Z"
-    },
-    {
-      "entry_id": "item_1795669386521",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363414269959043@newsletter",
-      "added_at": "2026-11-26T05:03:06.521Z"
-    },
-    {
-      "entry_id": "item_1795669408304",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363432578760790@newsletter",
-      "added_at": "2026-11-26T05:03:28.304Z"
-    },
-    {
-      "entry_id": "item_1795669423094",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363413535905740@newsletter",
-      "added_at": "2026-11-26T05:03:43.094Z"
-    },
-    {
-      "entry_id": "item_1795669440608",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363433078072515@newsletter",
-      "added_at": "2026-11-26T05:04:00.608Z"
-    },
-    {
-      "entry_id": "item_1795669457275",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363412772173961@newsletter",
-      "added_at": "2026-11-26T05:04:17.275Z"
-    },
-    {
-      "entry_id": "item_1795669470210",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363412265633972@newsletter",
-      "added_at": "2026-11-26T05:04:30.210Z"
-    },
-    {
-      "entry_id": "item_1795669490397",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363430893651312@newsletter",
-      "added_at": "2026-11-26T05:04:50.397Z"
-    },
-    {
-      "entry_id": "item_1795669507226",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363414165430562@newsletter",
-      "added_at": "2026-11-26T05:05:07.226Z"
     },
     {
       "entry_id": "item_1795669589929",
@@ -4262,14 +3964,6 @@
       "type": "channel",
       "target": "120363415188430329@newsletter",
       "added_at": "2026-12-12T08:09:00.192Z"
-    },
-    {
-      "entry_id": "item_1797171701889",
-      "username": "ardhita",
-      "role": "user",
-      "type": "channel",
-      "target": "120363409282014452@newsletter",
-      "added_at": "2026-12-13T14:21:41.889Z"
     },
     {
       "entry_id": "item_1797319670555",
