@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T06:56:48.214Z",
-  "total_items": 640,
+  "updated_at": "2026-12-26T15:04:30.113Z",
+  "total_items": 641,
   "channels": [
     "120363402868866359@newsletter",
     "120363408089676699@newsletter",
@@ -643,7 +643,8 @@
     "https://chat.whatsapp.com/CYFIJUBnTEKAKpOmEkoCyI",
     "https://chat.whatsapp.com/IZ3zlWArNarGG7CZy2zczi",
     "https://chat.whatsapp.com/JEkXnCCzpICJYmme34UUlS",
-    "https://chat.whatsapp.com/EXzQtfv3VbiCTwPz6FTZim"
+    "https://chat.whatsapp.com/EXzQtfv3VbiCTwPz6FTZim",
+    "https://chat.whatsapp.com/E6Zv5j4PNL92UCxuv49KNk"
   ],
   "notifications": [
     {
@@ -5776,6 +5777,14 @@
       "type": "channel",
       "target": "120363409141813531@newsletter",
       "added_at": "2026-12-25T14:39:57.756Z"
+    },
+    {
+      "entry_id": "item_1798297470112",
+      "username": "paxbar_",
+      "role": "admin",
+      "type": "group",
+      "target": "https://chat.whatsapp.com/E6Zv5j4PNL92UCxuv49KNk",
+      "added_at": "2026-12-26T15:04:30.112Z"
     }
   ]
 }
